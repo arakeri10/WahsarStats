@@ -6,7 +6,7 @@
 
     <groupId>fr.soraxdubbing</groupId>
     <artifactId>SAOStats</artifactId>
-    <version>1.2</version>
+    <version>1.5</version>
     <packaging>jar</packaging>
 
     <name>SAOStats</name>
@@ -83,6 +83,12 @@
 
     <dependencies>
         <dependency>
+            <groupId>org.spigotmc</groupId>
+            <artifactId>spigot-api</artifactId>
+            <version>1.16.5-R0.1-SNAPSHOT</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
             <groupId>de.tr7zw</groupId>
             <artifactId>item-nbt-api-plugin</artifactId>
             <version>2.10.0</version>
@@ -92,12 +98,6 @@
             <groupId>com.github.Electroid</groupId>
             <artifactId>intake</artifactId>
             <version>491a0c520fd2c0c0caabaeef90d64e3b65f270dd</version>
-        </dependency>
-        <dependency>
-            <groupId>org.spigotmc</groupId>
-            <artifactId>spigot-api</artifactId>
-            <version>1.16.5-R0.1-SNAPSHOT</version>
-            <scope>provided</scope>
         </dependency>
     </dependencies>
 </project>

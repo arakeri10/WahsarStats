@@ -163,7 +163,6 @@ public class DurabilityCommand {
         itemMeta.setLore(newLores);
 
         item.setItemMeta(itemMeta);
-
     }
 
     private ItemMeta getItemMeta(ItemStack item){
