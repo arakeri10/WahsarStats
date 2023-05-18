@@ -1,14 +1,7 @@
-name: SAOStats
+name: WahsarStats
 version: '${project.version}'
-main: fr.soraxdubbing.saostats.SAOStats
+main: fr.soraxdubbing.wahsarstats.WahsarStats
 api-version: 1.16
-authors: [ SoraxDubbing ]
-description: Plugin de modification d'items pour le serveur SAOFrance
+authors: [ SoraxDubbing, Arakeri10 ]
+description: Plugin item modify WahsarCraft
 depend: [NBTAPI]
-commands:
-  customise:
-    description: Permet de customiser un item
-    usage: /saosstats <item> <type> <value>
-    aliases: [saostats]
-    permission: saosstats.modify
-    permission-message: "&cVous n'avez pas la permission d'utiliser cette commande"

@@ -5,15 +5,15 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>fr.soraxdubbing</groupId>
-    <artifactId>SAOStats</artifactId>
-    <version>1.5</version>
+    <artifactId>WahsarStats</artifactId>
+    <version>2.0</version>
     <packaging>jar</packaging>
 
-    <name>SAOStats</name>
+    <name>WahsarStats</name>
 
-    <description>Plugin de modification d'items pour le serveur SAOFrance</description>
+    <description>Plugin item modify WahsarCraft</description>
     <properties>
-        <java.version>11</java.version>
+        <java.version>16</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
