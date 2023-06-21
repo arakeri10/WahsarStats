@@ -16,6 +16,7 @@ fr\soraxdubbing\wahsarstats\module\HandedItemProvider.class
 fr\soraxdubbing\wahsarstats\commands\HealthCommand.class
 fr\soraxdubbing\wahsarstats\event\ItemVariableGiveDamageEvent.class
 fr\soraxdubbing\wahsarstats\ItemInformations.class
+fr\soraxdubbing\wahsarstats\event\EntityDamageEvent.class
 fr\soraxdubbing\wahsarstats\commands\DurabilityCommand.class
 fr\soraxdubbing\wahsarstats\event\ItemDurabilityReduceEvent.class
 fr\soraxdubbing\wahsarstats\event\ItemFixGiveDamageEvent.class

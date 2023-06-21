@@ -9,8 +9,5 @@
         <module name="WahsarStats" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel>
-      <module name="SAOStats" target="11" />
-    </bytecodeTargetLevel>
   </component>
 </project>
