@@ -4,4 +4,4 @@ main: fr.soraxdubbing.wahsarstats.WahsarStats
 api-version: 1.16
 authors: [ SoraxDubbing, Arakeri10 ]
 description: Plugin item modify WahsarCraft
-depend: [NBTAPI]
+depend: []
